@@ -1,0 +1,19 @@
+{
+  "name": "basic-express-server",
+  "version": "1.0.0",
+  "description": "A simple Express.js server with basic routes",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=18.11.0"
+  },
+  "keywords": ["nodejs", "express", "server", "api"],
+  "author": "",
+  "license": "ISC"
+}
